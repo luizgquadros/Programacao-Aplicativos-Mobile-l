@@ -1,8 +1,8 @@
 # AlunoNotas – App de Média
 
-App Android que calcula a média final de um aluno a partir de 4 notas e do número de faltas, e mostra se ele foi aprovado ou reprovado.
+> Atividade desenvolvida na disciplina de **Programação de Aplicativos Mobile I**, no **2º ano do Ensino Médio Técnico** da **Etec Uirapuru**.
 
-Projeto da matéria **Programação de Aplicativos Mobile I** – 2º ano do MTEC Desenvolvimento de Sistemas (Etec Uirapuru).
+App Android que calcula a média final de um aluno a partir de 4 notas e do número de faltas, e mostra se ele foi aprovado ou reprovado.
 
 ## Como funciona
 
@@ -45,10 +45,6 @@ app/src/main/
 - Validação de campos com `setError`
 - Conversão de texto para número com `Integer.parseInt`
 - Mensagens com `Toast` e troca de cor do texto com `setTextColor`
-
-## Como rodar
-
-Abra a pasta `AlunoNotas` no Android Studio, espere o Gradle sincronizar e rode em um emulador ou celular (Android 7.0 / API 24 ou superior).
 
 ## Material de apoio
 

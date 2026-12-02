@@ -1,8 +1,8 @@
 # ExecutandoVideos – Player de Vídeo
 
-App Android que mostra a tela de detalhes de um episódio de **Dragon Ball Z** (imagem, título, ano, avaliação e descrição) e, ao tocar no botão de play, abre o vídeo em tela cheia.
+> Atividade desenvolvida na disciplina de **Programação de Aplicativos Mobile I**, no **2º ano do Ensino Médio Técnico** da **Etec Uirapuru**.
 
-Projeto da matéria **Programação de Aplicativos Mobile I** – 2º ano do MTEC Desenvolvimento de Sistemas (Etec Uirapuru).
+App Android que mostra a tela de detalhes de um episódio de **Dragon Ball Z** (imagem, título, ano, avaliação e descrição) e, ao tocar no botão de play, abre o vídeo em tela cheia.
 
 ## Telas
 
@@ -43,10 +43,6 @@ app/src/main/
 - `ImageView` clicável abrindo outra tela com `Intent`
 - `RatingBar` e `ConstraintLayout`
 - Orientação de tela e modo tela cheia
-
-## Como rodar
-
-Abra a pasta `ExecutandoVideos` no Android Studio, espere o Gradle sincronizar e rode em um emulador ou celular (Android 7.0 / API 24 ou superior).
 
 ## Material de apoio
 

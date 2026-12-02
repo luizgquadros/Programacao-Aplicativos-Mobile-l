@@ -1,8 +1,8 @@
 # SharedPreferences – Cadastro e Login
 
-App Android com cadastro de usuário, tela de login e tela inicial. Os dados ficam salvos no próprio celular usando **SharedPreferences**, com a opção de lembrar as credenciais para entrar direto.
+> Atividade desenvolvida na disciplina de **Programação de Aplicativos Mobile I**, no **2º ano do Ensino Médio Técnico** da **Etec Uirapuru**.
 
-Projeto da matéria **Programação de Aplicativos Mobile I** – 2º ano do MTEC Desenvolvimento de Sistemas (Etec Uirapuru).
+App Android com cadastro de usuário, tela de login e tela inicial. Os dados ficam salvos no próprio celular usando **SharedPreferences**, com a opção de lembrar as credenciais para entrar direto.
 
 ## Telas
 
@@ -48,10 +48,6 @@ app/src/main/
 - Tela inicial definida no `AndroidManifest.xml`
 - Validação de campos com `setError` e mensagens com `Toast`
 - Data e hora formatadas com `SimpleDateFormat`
-
-## Como rodar
-
-Abra a pasta `SharedPreferences` no Android Studio, espere o Gradle sincronizar e rode em um emulador ou celular (Android 7.0 / API 24 ou superior). Na primeira vez, toque em **NOVO USUARIO** para criar a conta.
 
 ## Material de apoio
 
