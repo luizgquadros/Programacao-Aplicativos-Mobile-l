@@ -53,3 +53,7 @@ Abra a pasta `AlunoNotas` no Android Studio, espere o Gradle sincronizar e rode 
 ## Material de apoio
 
 Os slides da aula estão em [`docs/`](docs/).
+
+## Autor
+
+Luiz Quadros - https://github.com/luizgquadros

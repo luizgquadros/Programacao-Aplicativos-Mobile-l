@@ -30,4 +30,4 @@ Cada pasta é um projeto independente do Android Studio, feito em **Java** com l
 
 ## Autor
 
-**Luiz Gustavo Nogueira de Quadros** – aluno do 2º ano do MTEC Desenvolvimento de Sistemas, Etec Uirapuru.
+Luiz Quadros - https://github.com/luizgquadros

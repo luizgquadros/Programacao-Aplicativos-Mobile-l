@@ -56,3 +56,7 @@ Abra a pasta `SharedPreferences` no Android Studio, espere o Gradle sincronizar 
 ## Material de apoio
 
 Os slides das aulas estão em [`docs/`](docs/).
+
+## Autor
+
+Luiz Quadros - https://github.com/luizgquadros

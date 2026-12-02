@@ -51,3 +51,7 @@ Abra a pasta `ExecutandoVideos` no Android Studio, espere o Gradle sincronizar e
 ## Material de apoio
 
 O passo a passo da aula está em [`docs/`](docs/).
+
+## Autor
+
+Luiz Quadros - https://github.com/luizgquadros
